@@ -3,10 +3,9 @@ import qrcode
 
 print("===== QR KOD GENERATORU =====")
 
-# İstifadəçidən məlumatı alırıq
 melumat = input("QR koda çevirmək istədiyiniz məlumatı daxil edin: ")
 
-# QR kod yaradırıq
+
 qr = qrcode.QRCode(
     version=1,
     error_correction=qrcode.constants.ERROR_CORRECT_H,
